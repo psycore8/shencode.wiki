@@ -2,7 +2,7 @@
 
 ## Main Argunents
 
-- [[Create Payloads with metasploit|create]]
+- [[Create Payloads|create]]
 - [[Encode Payloads|encode]]
 - [[Extract from position x to y|extract]]
 - [[Inject your Payload|inject]]
