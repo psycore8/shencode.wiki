@@ -8,6 +8,10 @@ You can create your payloads with the [metasploit framework](https://github.com/
 
 ## Polymorphic Payload
 
+```python
+python shencode.py create --xor-stub -f xor-encoded.raw -o output.raw --xor-key 63
+```
+
 The polymorphic feature provides a multi layer protection from evasion:
 
 1. The raw payload will be encoded by `XOR` with your custom key
