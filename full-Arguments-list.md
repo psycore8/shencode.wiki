@@ -4,6 +4,10 @@
 | ----------- | -------------- | --------- | ------------------------------------------------------------------------------------- | --- |
 | create      |                |           | create a shellcode using msfvenom                                                     |     |
 |             | --cmd          | -c        | msfvenom command line, use quotation marks and equal sign e.g --cmd=\"-p ...\"        |     |
+|             | --xor-stub       | -x        | create payload from a raw file, encode with xor, add to xor stub                      |           |
+|             | --xor-filename   | -f        | Input file to use with xor stub                                                       |           |
+|             | --xor-outputfile | -o        | outputfile for xor stub                                                               |           |
+|             | --xor-key        | -k        | the XOR key to use    
 | encode      |                |           | Shellcode encoding                                                                    |     |
 |             | --filename     | -f        | raw input file with shellcode                                                         |     |
 |             | --ror2rol      | -r        | encode windows function hashes to ROL                                                 |     |
