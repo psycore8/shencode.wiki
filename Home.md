@@ -1,6 +1,6 @@
 # ShenCode docs
 
-## Main Argunents
+## Main Arguments
 
 - [[Create Payloads|create]]
 - [[Encode Payloads|encode]]
