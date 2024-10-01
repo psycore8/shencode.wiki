@@ -2,20 +2,20 @@
 
 ## Encoder
 
-- [[xorenc|XOR encoder]]
-- [[xorpoly|polymorphic XOR]]
+- [[XOR encoder|xorenc]]
+- [[polymorphic XOR|xorpoly]]
 ## Obfuscator
 
-- [[qrcode|QR-Code]]
-- [[ror2rol|ROR13 to ROL Encoder]]
-- [[uuid|UUID]]
+- [[QR-Code|qrcode]]
+- [[ROR13 to ROL Encoder|ror2rol]]
+- [[UUID|uuid]]
 
 ## General
 
-- [[msfvenom|Create Payloads with msfvenom]]
-- [[extract|Extract code from x to y]]
-- [[inject|Inject a shellcode to a process]]
-- [[formatout|Display a binary file as human readable output]]
+- [[Create Payloads with msfvenom|msfvenom]]
+- [[Extract code from x to y|extract]]
+- [[Inject a shellcode to a process|inject]]
+- [[Display a binary file as human readable output|formatout]]
 
 ## Argument List
 
