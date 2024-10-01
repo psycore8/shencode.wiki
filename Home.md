@@ -1,12 +1,21 @@
 # ShenCode docs
 
-## Main Arguments
+## Encoder
 
-- [[Create Payloads|create]]
-- [[Encode Payloads|encode]]
-- [[Extract from position x to y|extract]]
-- [[Inject your Payload|inject]]
-- [[Output in different styles|output]]
+- [[xorenc|XOR encoder]]
+- [[xorpoly|polymorphic XOR]]
+## Obfuscator
+
+- [[qrcode|QR-Code]]
+- [[ror2rol|ROR13 to ROL Encoder]]
+- [[uuid|UUID]]
+
+## General
+
+- [[msfvenom|Create Payloads with msfvenom]]
+- [[extract|Extract code from x to y]]
+- [[inject|Inject a shellcode to a process]]
+- [[formatout|Display a binary file as human readable output]]
 
 ## Argument List
 
