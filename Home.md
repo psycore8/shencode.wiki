@@ -2,8 +2,10 @@
 
 ## Encoder
 
+- [[AES En-/Decrypt|aesenc]]
 - [[XOR encoder|xorenc]]
 - [[polymorphic XOR|xorpoly]]
+
 ## Obfuscator
 
 - [[QR-Code|qrcode]]
