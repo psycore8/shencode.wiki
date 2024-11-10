@@ -6,7 +6,7 @@ The formatout module converts the content of a binary file in a human readable o
 
 ## command
 
-`python shencode.py formatout --input shell.raw --syntax {inspect, [c, casm, cs, ps1, py, hex, base64]} {--lines} {--write output.txt}`
+`python shencode.py formatout --input shell.raw --syntax [inspect, {c, casm, cs, ps1, py, hex, base64}] {--lines} {--write output.txt}`
 
 ## language outputs
 
