@@ -12,6 +12,8 @@ The polymorphic ByteSwapper:
 4. Your XOR key is adjusted in the decoder at offset 36
 5. The finalized shellcode is saved as a file
 
+![2024-250-Animation](https://github.com/user-attachments/assets/365754b2-7538-4e93-a24e-e2a227b0f3d4)
+
 ByteSwapper works according to this scheme:
 
 $EncryptedByte(even) = Byte(even) \wedge Key(XOR)$
