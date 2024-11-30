@@ -1,20 +1,20 @@
-# output shellcode in different styles
+# Output shellcode in different styles
 
-## description
+## Description
 
 The formatout module converts the content of a binary file in a human readable output. You can use different styles:
 
-## command
+## Command
 
-`python shencode.py formatout --input shell.raw --syntax [inspect, {c, casm, cs, ps1, py, hex, base64}] {--lines} {--write output.txt}`
+`python shencode.py formatout --input shell.raw --syntax [inspect, {c, casm, cs, ps1, py, hex, base64}] {--lines} {--no-break} {--write output.txt}`
 
-## language outputs
+## Language outputs
 
 ### C / C++
 
 Well known C / C++ output.
 
-#### example
+#### Example
 
 `--syntax c`
 
@@ -27,7 +27,7 @@ Well known C / C++ output.
 
 If you want to inject Code with inline assembly in C, you need this special output.
 
-#### example
+#### Example
 
 `--syntax casm`
 
@@ -40,7 +40,7 @@ If you want to inject Code with inline assembly in C, you need this special outp
 
 This is the C# output format.
 
-#### example
+#### Example
 
 `--syntax cs`
 
@@ -53,7 +53,7 @@ This is the C# output format.
 
 This generates a PowerShell byte array.
 
-#### example
+#### Example
 
 `--syntax ps1`
 
@@ -66,7 +66,7 @@ This generates a PowerShell byte array.
 
 If you want to work with a python byte array, here you are!
 
-#### example
+#### Example
 
 `--syntax py`
 
@@ -79,7 +79,7 @@ buf += b'\x55\x48\x89\xe5\x48\x83\xec\x40\x48\x31\xc0\x48'
 
 Text-based outputs are hex and base64.
 
-#### example
+#### Example
 
 `--syntax hex`
 
@@ -93,9 +93,9 @@ Text-based outputs are hex and base64.
 NTU0ODg5ZTU0ODgzZWM0MDQ4MzFjMDQ4ODk0NWY4NDg4OTQ1ZjA0ODg5NDVlODQ4ODk0NWUwNDg4OTQ1ZDg0ODg5NDVkMDQ4ODk0NWM4NTA0OGI4NTc2OTZlNDU3ODY1NjMxMTQ4YzFlMDA4NDhjMWU4MDg1MD...NDg4M2M0Mzg0ODgzYzQxODQ4ODNjNDA4NWQ=
 ```
 
-## additional outputs
+## Additional outputs
 
-### inspect
+### Inspect
 
 If you want to analyze a shellcode, try to use the `--syntax inspect` command. This will display 8 byte per line with additional offsets.
 
@@ -108,7 +108,7 @@ If you want to analyze a shellcode, try to use the `--syntax inspect` command. T
 [+] DONE!
 ```
 
-### lines
+### Lines
 
 You can add lines/offsets to your output for a better readability and analysis with `--lines --syntax c`
 
@@ -119,7 +119,11 @@ You can add lines/offsets to your output for a better readability and analysis w
 [+] DONE!
 ```
 
-### write output in a template
+### No-break
+
+Disable Line Breaks with the `--no-break` argument
+
+### Write output in a template
 
 You can prepare files to replace a variable with the generated output:
 
