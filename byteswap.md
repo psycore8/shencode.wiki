@@ -17,6 +17,7 @@ The polymorphic ByteSwapper:
 ByteSwapper works according to this scheme:
 
 $EncryptedByte(even) = Byte(even) \wedge Key(XOR)$
+
 $EncryptedByte(odd) = Byte(odd) \wedge EncryptedByte(even)$
 
 An example with an XOR key of 20 (hexadecimal):
